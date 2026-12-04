@@ -1,47 +1,66 @@
 # Hi, I'm Shirisha Kamble 👋
 
-### Aspiring Data Analyst | SQL | Python | Excel | Power BI
+### Aspiring Data Analyst | BCA Graduate (2026) | Nagpur, India
 
-I'm an aspiring Data Analyst passionate about working with data, discovering meaningful insights, and building interactive dashboards that support better decision-making.
+I turn raw data into clear, actionable insights. I work with **Power BI, SQL, Python and Excel** to clean data, analyse trends and build interactive dashboards that support decision-making.
 
-I'm currently strengthening my analytical skills through hands-on projects and continuous learning.
+I'm currently looking for an **entry-level Data Analyst role or internship**.
 
-### 🛠️ Skills & Tools
+---
 
-- **Data Analysis:** Data Cleaning, Exploratory Data Analysis, Reporting
-- **SQL:** MySQL, Joins, Aggregations, Subqueries
-- **Python:** Pandas, NumPy, Basic Data Analysis
-- **Microsoft Excel:** Pivot Tables, VLOOKUP, Charts
-- **Power BI:** Interactive Dashboards, KPI Cards, Slicers, Data Visualization
+## 🛠️ Skills
 
-### 📊 Projects
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-**1. HR Analytics & Employee Attrition Dashboard**
-- Analyzes employee attrition, demographics, job roles, overtime, and job satisfaction.
-- Uses interactive visualizations, KPI cards, and filters.
+| Area | Tools and techniques |
+| --- | --- |
+| Business Intelligence | Power BI, Power Query, KPI cards, slicers, interactive dashboards |
+| Databases | MySQL: joins, GROUP BY, subqueries, aggregate functions |
+| Analysis & Reporting | Excel: Pivot Tables, VLOOKUP, charts, data cleaning |
+| Programming | Python: Pandas, NumPy, data wrangling, exploratory analysis |
 
-**2. Financial Sales Performance Dashboard**
-- Explores sales, profit, discounts, products, countries, and customer segments.
-- Presents business metrics through interactive Power BI visualizations.
+---
 
-**3. Electricity Billing Management System**
-- Built using Python, Tkinter, and MySQL.
-- Includes customer management, billing, tax calculations, and database operations.
+## 📊 Featured Projects
 
-*Project repositories and screenshots will be added as my portfolio develops.*
+### 🛍️ Customer Shopping Behaviour Analysis
+**Python (Pandas) · MySQL · Power BI · Excel**
+Cleaned and segmented customer transaction data in Pandas, stored it in MySQL, and wrote SQL queries on revenue, payment methods, categories, demographics and monthly sales. Presented the findings in an interactive Power BI dashboard.
 
-### 🎯 Currently Learning
+### 👥 HR Analytics & Employee Attrition Dashboard
+**Power BI · Excel**
+Interactive dashboard analysing employee attrition across departments, job roles, age groups, overtime and job satisfaction, with KPI cards and slicers.
 
-- Advanced Excel and Power BI
-- SQL for business analysis
-- Python data analysis with Pandas
-- Data storytelling and business insights
+### 💰 Financial Sales Performance Dashboard
+**Power BI · Excel**
+Dashboard analysing sales, profit and discount patterns across countries, products and customer segments, with trend visuals and slicers.
 
-### 🤝 Connect With Me
+### 🧾 Electro Billing Management System
+**Python · Tkinter · MySQL**
+Desktop billing application with a Tkinter interface and a MySQL database to store and retrieve billing data.
 
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/shirisha-kamble-57a03b250/)
-- **Email:** shirishakamble05@gmail.com
+---
 
-I'm open to **Data Analyst internship and entry-level opportunities** where I can learn, grow, and contribute to data-driven projects.
+## 🎓 Education & Certifications
 
-Thanks for visiting my profile! 
+- **BCA (2023 – 2026)**: Kamla Nehru Mahavidyalaya, RTMNU, Nagpur
+- Python Programming for Data Analysis
+- Excel & Power BI Course
+- SQL Certification
+- C and C++ Programming
+- Artificial Intelligence: Concept Centric and Industry Oriented
+
+---
+
+## 📫 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shirisha-kamble)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shirishakamble05@gmail.com)
+
+⭐ Open to Data Analyst roles and internships. Feel free to reach out!
