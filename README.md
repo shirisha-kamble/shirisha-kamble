@@ -1,6 +1,6 @@
 # Hi, I'm Shirisha Kamble 👋
 
-### Aspiring Data Analyst | BCA Graduate (2026) | Nagpur, India
+### Data Analyst | BCA Graduate (2026) | Nagpur, India
 
 I turn raw data into clear, actionable insights. I work with **Power BI, SQL, Python and Excel** to clean data, analyse trends and build interactive dashboards that support decision-making.
 
