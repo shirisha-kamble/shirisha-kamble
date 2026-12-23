@@ -33,18 +33,6 @@ I'm currently looking for an **entry-level Data Analyst role or internship**.
 **Python (Pandas) · MySQL · Power BI · Excel**
 Cleaned and segmented customer transaction data in Pandas, stored it in MySQL, and wrote SQL queries on revenue, payment methods, categories, demographics and monthly sales. Presented the findings in an interactive Power BI dashboard.
 
-**E-Commerce Sales Analysis 
-Python • MySQL • Power BI**
-- Cleaned and processed 4 datasets using Python (Pandas).
-- Analyzed sales performance and customer behaviour using MySQL.
-- Developed an interactive Power BI dashboard with KPIs and business insights.
-- Analyzed 28,505 records across customers, products, orders and order items.
-
-**Key Findings:**
-- Total Revenue: 1,926,534.20
-- Completed Orders: 8,456
-- Total Customers: 3,600
-- Total Profit: 970,508
 
 🔗 **[View Project on GitHub](https://github.com/shirisha-kamble/Ecommerce-Sales-Analysis)**
 
