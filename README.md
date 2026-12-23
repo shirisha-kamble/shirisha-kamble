@@ -34,8 +34,6 @@ I'm currently looking for an **entry-level Data Analyst role or internship**.
 Cleaned and segmented customer transaction data in Pandas, stored it in MySQL, and wrote SQL queries on revenue, payment methods, categories, demographics and monthly sales. Presented the findings in an interactive Power BI dashboard.
 
 
-🔗 **[View Project on GitHub](https://github.com/shirisha-kamble/Ecommerce-Sales-Analysis)**
-
 ### 👥 HR Analytics & Employee Attrition Dashboard
 **Power BI · Excel**
 Interactive dashboard analysing employee attrition across departments, job roles, age groups, overtime and job satisfaction, with KPI cards and slicers.
